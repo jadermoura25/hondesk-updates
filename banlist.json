@@ -1,6 +1,8 @@
 {
-  "bannedIps": [],
+  "bannedIps": [
+    "203.0.113.99"
+  ],
   "bannedIds": [],
-  "updatedAt": "2026-12-01T20:51:56.749Z",
-  "signature": "UL6hX9+yJ8s7ujFYozkowTIdtiMY+cPtIrIuMXc571nUdSoomUNWxl4z7nj7VF24HVMpbPyXaRSqf7xrMlZbAw=="
+  "updatedAt": "2026-12-01T21:02:03.302Z",
+  "signature": "UPWLKG5M0ubhRjKBc/M7+SU+nGoh4azrFvTSGbr9EPrT2ddmGR6fL0fPzhpiH4gdVyOqDPkF/cVLo9zcF6W9BA=="
 }
