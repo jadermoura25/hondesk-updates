@@ -2,7 +2,9 @@
   "bannedIps": [
     "203.0.113.99"
   ],
-  "bannedIds": [],
-  "updatedAt": "2026-12-01T21:02:03.302Z",
-  "signature": "UPWLKG5M0ubhRjKBc/M7+SU+nGoh4azrFvTSGbr9EPrT2ddmGR6fL0fPzhpiH4gdVyOqDPkF/cVLo9zcF6W9BA=="
+  "bannedIds": [
+    "248541822"
+  ],
+  "updatedAt": "2026-12-01T21:02:04.943Z",
+  "signature": "0wq75Ek2/LqyT2DsgQcZktoLPpEjkJJpn9/lGmXkY6fI1o91SaaiYGctv4YvZh0em5QXRCioV1Ejp5S/UBdWBw=="
 }
