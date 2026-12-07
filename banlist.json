@@ -1,10 +1,8 @@
 {
   "bannedIps": [],
-  "bannedIds": [
-    "947270985"
-  ],
+  "bannedIds": [],
   "wipedIds": [],
-  "updatedAt": "2026-12-07T05:06:16.848Z",
-  "signature": "27RHkjr15v5iHkQJCvnmYf+dR1/GL27nCrAIDCQwa6SPduij/Fib8Re0zYBNnKL0oM2SVTLEnP5CpP7Vllw6CQ==",
-  "wipeSignature": "cxxW4w4zqdRnjCj6OHFHUV2Erg6KEocxBH3qVB3HDHsNyPQB11j077H5ulozfCoSZJLk3+/aoYYicSw+kGU1CA=="
+  "updatedAt": "2026-12-07T05:06:20.089Z",
+  "signature": "eNfHZHf2LtNDlsB2Ps0Bbxh5Zq+391vK0xZHOD0njj9tgQ0qxr110ZYswcIx89eZTU5bdX32zwC6572rJfLABQ==",
+  "wipeSignature": "tu+ZdvnVvAThYOUaeb5OtkMwtYyW0F2+Al5B2B3A1Hi+Vj0jRIIaDEdbgApjUe+I08x5UIMdL4ajmjrjbstSCg=="
 }
